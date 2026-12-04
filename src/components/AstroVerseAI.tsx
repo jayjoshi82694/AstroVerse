@@ -143,8 +143,7 @@ export default function AstroVerseAI() {
         setError("Your question will continue, but cloud history could not be saved.");
       }
 
-      const response = await fetch(`https://${projectId}.supabase.co/functions/v1/make-server-e09e5f70/chat`, {
-        method: "POST",
+      const response = await fetch(`https://${projectId}.supabase.co/functions/v1/server/make-server-e09e5f70/chat`, {        method: "POST",
         headers: {
           "Content-Type": "application/json",
           "Authorization": `Bearer ${session?.access_token || publicAnonKey}`,
