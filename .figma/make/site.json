@@ -1,0 +1,11 @@
+{
+  "title": "AstroVerse — Explore the Universe",
+  "description": "Explore an immersive 3D astronomy platform with interactive Solar System models, exoplanet data, space missions, cosmic imagery, and quizzes.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
